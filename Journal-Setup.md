@@ -28,14 +28,21 @@
 > 6. Habit Tracker
 >> -habits: 
 >>>1. wake up early by 7 am
->>>2. exercise for at least 1hr
->>>3. have 7hrs of sleep
->>>4. git contribution/commit
-> 7. MOOD TRACKER
+>>>2. watch sunrise
+>>>3. morning hot tea/ lemon drink
+>>>4. exercise for at least 1hr
+>>>5. meditation
+>>>6. have 7hrs of sleep
+>>>7. git contribution/commit
+>>>8. fruits
+>>>9. juice
+>>>10. veggies
+>>>11. proteins
+> 7. Mood Tracker
 > 8. Tasks List
 > 9. Notes
 > 10. Finances  
-> 11. FUTURE LOG
+> 11. Future Log
 	
 ### Week
 > 1. Tasks
