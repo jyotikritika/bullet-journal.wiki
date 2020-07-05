@@ -44,6 +44,10 @@
 > 10. Finances  
 > 11. Future Log
 	
-### Week
+### Daily
 > 1. Tasks
 > 2. TIL (Today I learned)
+
+### Week
+> 1. Week retrospective
+> 
