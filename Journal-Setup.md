@@ -11,6 +11,8 @@
 > 	- can categorise if you want
 > 5. Looking forward
 > 	- plans for next year
+> 6. What motivates me list
+>> - list of things that motivates you, to look to when you feel demotivated or low.
 
 ### Month
 > 1. Important Dates/Appointments
