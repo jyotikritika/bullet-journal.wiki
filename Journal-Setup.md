@@ -2,15 +2,15 @@
 
 ### Year
 > 1. Project ideas
->> -columns: idea / start date / end date
+>> - columns: idea / start date / end date
 > 2. GOALS 
 > 	- personal
 > 	- professional
 > 3. WISHLIST / BUCKET LIST
 > 4. BRAIN DUMP
-> 	- can categorise if you want
+>> - can categorise if you want
 > 5. Looking forward
-> 	- plans for next year
+>> - plans for next year
 > 6. What motivates me list
 >> - list of things that motivates you, to look to when you feel demotivated or low.
 
